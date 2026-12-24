@@ -1,7 +1,7 @@
 {
   "name": "linkedin-ads-agent",
   "displayName": "LinkedIn Ads Agent - GetRyze",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "LinkedIn Ads analysis and planning for B2B campaigns. Reviews LinkedIn Ads budgets, audiences, clicks, lead forms and cost per lead, and compares LinkedIn Ads leads with their sales status in your CRM. Prepares LinkedIn Ads audience options, ad copy drafts and a launch plan. Works with LinkedIn Ads and CRM data from MCP connectors that you choose, or with files you export. Creating or starting an ad or campaign in a LinkedIn Ads account needs your approval.",
   "author": {
     "name": "MediaRyze",
