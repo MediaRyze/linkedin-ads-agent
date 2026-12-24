@@ -15,6 +15,10 @@ This plugin is independent of LinkedIn and Microsoft. They do not make, sponsor 
    - **Files:** or add exports from Campaign Manager and your CRM to the chat. No connector is needed.
 3. Ask one of the questions below. If something is missing, the skill asks for it.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Why did our cost per lead on LinkedIn go up last month?"
